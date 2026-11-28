@@ -1,0 +1,13 @@
+# Replace @YOUR_GITHUB_USER before enabling required reviews.
+
+# Workflows, actions, and repository automation.
+# /.github/ @YOUR_GITHUB_USER
+
+# Authentication and authorization.
+# /src/auth/ @YOUR_GITHUB_USER
+# /server/auth/ @YOUR_GITHUB_USER
+
+# Database migrations.
+# /migrations/ @YOUR_GITHUB_USER
+# /db/migrations/ @YOUR_GITHUB_USER
+# /prisma/migrations/ @YOUR_GITHUB_USER
